@@ -1,2 +1,6 @@
 Wed Apr 22 11:28:10 WEDT 2026
+<<<<<<< HEAD
 Text from MAIN Branch
+=======
+Text from NewBranch
+>>>>>>> NewBranch
